@@ -1,0 +1,71 @@
+{% extends "library/base.html" %}
+
+{% block title %}
+
+{{ book.title }}
+
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h2>
+
+{{ book.title }}
+
+</h2>
+
+<hr>
+
+<p>
+
+<strong>Author:</strong>
+
+<a href="{% url 'author_detail' book.author.id %}">
+
+{{ book.author.name }}
+
+</a>
+
+</p>
+
+<p>
+
+<strong>Published Date:</strong>
+
+{{ book.published_date }}
+
+</p>
+
+<p>
+
+<strong>ISBN:</strong>
+
+{{ book.isbn }}
+
+</p>
+
+<h4>Description</h4>
+
+<p>
+
+{{ book.description }}
+
+</p>
+
+<a href="{% url 'book_list' %}"
+
+class="btn btn-secondary">
+
+Back
+
+</a>
+
+</div>
+
+</div>
+
+{% endblock %}

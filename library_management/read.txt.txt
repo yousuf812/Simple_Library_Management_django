@@ -1,0 +1,40 @@
+Step 8: Add Sample Authors
+Author 1
+Field	Value
+Name	J.K. Rowling
+Bio	British author famous for Harry Potter.
+Birth Date	1965-07-31
+
+
+Author 2
+Field	Value
+Name	George Orwell
+Bio	English novelist and essayist.
+Birth Date	1903-06-25
+
+
+
+Step 9: Add Sample Books
+Book 1
+Field	Value
+Title	Harry Potter and the Philosopher's Stone
+Description	Fantasy novel
+Author	J.K. Rowling
+Published Date	1997-06-26
+ISBN	9780747532743
+
+
+
+
+Book 2
+Field	Value
+Title	1984
+Description	Dystopian novel
+Author	George Orwell
+Published Date	1949-06-08
+ISBN	9780451524935
+
+
+user:admin
+email:admin@gmail.com
+pass:1234567890
